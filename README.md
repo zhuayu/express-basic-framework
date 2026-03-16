@@ -30,7 +30,7 @@
 
 4. npm run seed:run
 
-6. npm run start
+5. npm run start
 
 6. npm run migrate:rollback:all
 

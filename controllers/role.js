@@ -79,7 +79,7 @@ const rolelController = {
       res.json({error_code: 1, message: e.message || e.errors})
     }
   },
-  destoryUsers: async function(req, res, next) {
+  destroyUsers: async function(req, res, next) {
     const user_id = Number(req.body.user_id);
     const validator = new schema({
       user_id:  { type: 'number', required: true },
