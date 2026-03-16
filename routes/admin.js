@@ -19,7 +19,7 @@ router.delete('/role/:id', roleController.destroy);
 // 用户角色管理
 router.get('/role/:id/users', roleController.getUsers);
 router.post('/role/:id/users', roleController.storeUsers);
-router.delete('/role/:id/users', roleController.destoryUsers);
+router.delete('/role/:id/users', roleController.destroyUsers);
 // 角色权限管理
 router.get('/permissions', permissionController.index);
 router.get('/role/:id/permissions', roleController.getPermissions);
